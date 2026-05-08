@@ -1,0 +1,1038 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.8.0
+2 info using node@v24.13.1
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\svmal\OneDrive\Desktop\malu document\.npmrc
+5 silly config load:file:C:\Users\svmal\.npmrc
+6 silly config load:file:C:\Users\svmal\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\svmal\OneDrive\Desktop\malu document\.npm-cache\_logs\2026-02-25T08_31_54_339Z-
+10 verbose logfile C:\Users\svmal\OneDrive\Desktop\malu document\.npm-cache\_logs\2026-02-25T08_31_54_339Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with EACCES
+14 silly idealTree buildDeps
+15 silly reify mark retired [
+15 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\aria-hidden'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\autoprefixer'
+16 silly reify ]
+17 silly reify mark retired [
+17 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\cmdk'
+17 silly reify ]
+18 silly reify mark retired [
+18 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\d3-format'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\enhanced-resolve'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\fast-equals'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\fraction.js'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\input-otp'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\jiti'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\lucide-react'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\magic-string'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\next'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\next-themes'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\react-day-picker'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\react-hook-form'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\react-remove-scroll'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\react-resizable-panels'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\recharts'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\sonner'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\tailwind-merge'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\tailwindcss'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\tapable'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\tw-animate-css'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\use-sync-external-store'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\vaul'
+39 silly reify ]
+40 silly reify mark retired [
+40 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\zod'
+40 silly reify ]
+41 silly reify mark retired [
+41 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\dom'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\core'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@babel\\runtime'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\react-dom'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@hookform\\resolvers'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@emnapi\\runtime'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@next\\env'
+47 silly reify ]
+48 silly reify mark retired [
+48 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@next\\swc-win32-x64-msvc'
+48 silly reify ]
+49 silly reify mark retired [
+49 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\number'
+49 silly reify ]
+50 silly reify mark retired [
+50 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-arrow'
+50 silly reify ]
+51 silly reify mark retired [
+51 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-accordion'
+51 silly reify ]
+52 silly reify mark retired [
+52 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-aspect-ratio'
+52 silly reify ]
+53 silly reify mark retired [
+53 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-alert-dialog'
+53 silly reify ]
+54 silly reify mark retired [
+54 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-collapsible'
+54 silly reify ]
+55 silly reify mark retired [
+55 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-avatar'
+55 silly reify ]
+56 silly reify mark retired [
+56 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-collection'
+56 silly reify ]
+57 silly reify mark retired [
+57 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-checkbox'
+57 silly reify ]
+58 silly reify mark retired [
+58 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-context-menu'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-direction'
+59 silly reify ]
+60 silly reify mark retired [
+60 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-dropdown-menu'
+60 silly reify ]
+61 silly reify mark retired [
+61 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-hover-card'
+61 silly reify ]
+62 silly reify mark retired [
+62 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-label'
+62 silly reify ]
+63 silly reify mark retired [
+63 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-menu'
+63 silly reify ]
+64 silly reify mark retired [
+64 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-menubar'
+64 silly reify ]
+65 silly reify mark retired [
+65 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-popover'
+65 silly reify ]
+66 silly reify mark retired [
+66 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-navigation-menu'
+66 silly reify ]
+67 silly reify mark retired [
+67 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-popper'
+67 silly reify ]
+68 silly reify mark retired [
+68 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-progress'
+68 silly reify ]
+69 silly reify mark retired [
+69 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-radio-group'
+69 silly reify ]
+70 silly reify mark retired [
+70 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-scroll-area'
+70 silly reify ]
+71 silly reify mark retired [
+71 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-roving-focus'
+71 silly reify ]
+72 silly reify mark retired [
+72 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-select'
+72 silly reify ]
+73 silly reify mark retired [
+73 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-separator'
+73 silly reify ]
+74 silly reify mark retired [
+74 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-slider'
+74 silly reify ]
+75 silly reify mark retired [
+75 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-slot'
+75 silly reify ]
+76 silly reify mark retired [
+76 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-tabs'
+76 silly reify ]
+77 silly reify mark retired [
+77 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-switch'
+77 silly reify ]
+78 silly reify mark retired [
+78 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-toast'
+78 silly reify ]
+79 silly reify mark retired [
+79 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-toggle'
+79 silly reify ]
+80 silly reify mark retired [
+80 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-tooltip'
+80 silly reify ]
+81 silly reify mark retired [
+81 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-toggle-group'
+81 silly reify ]
+82 silly reify mark retired [
+82 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-use-is-hydrated'
+82 silly reify ]
+83 silly reify mark retired [
+83 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-use-previous'
+83 silly reify ]
+84 silly reify mark retired [
+84 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-use-rect'
+84 silly reify ]
+85 silly reify mark retired [
+85 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-use-size'
+85 silly reify ]
+86 silly reify mark retired [
+86 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\rect'
+86 silly reify ]
+87 silly reify mark retired [
+87 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-visually-hidden'
+87 silly reify ]
+88 silly reify mark retired [
+88 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\node'
+88 silly reify ]
+89 silly reify mark retired [
+89 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\oxide'
+89 silly reify ]
+90 silly reify mark retired [
+90 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\postcss'
+90 silly reify ]
+91 silly reify mark retired [
+91 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\oxide-win32-x64-msvc'
+91 silly reify ]
+92 silly reify mark retired [
+92 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@vercel\\analytics'
+92 silly reify ]
+93 silly reify mark retired [
+93 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\d3-array'
+93 silly reify ]
+94 silly reify mark retired [
+94 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\d3-shape'
+94 silly reify ]
+95 silly reify mark retired [
+95 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\node'
+95 silly reify ]
+96 silly reify mark retired [
+96 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\browserslist',
+96 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\browserslist',
+96 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\browserslist.cmd',
+96 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\browserslist.ps1'
+96 silly reify ]
+97 silly reify mark retired [
+97 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\baseline-browser-mapping',
+97 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\baseline-browser-mapping',
+97 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\baseline-browser-mapping.cmd',
+97 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\baseline-browser-mapping.ps1'
+97 silly reify ]
+98 silly reify mark retired [
+98 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\loose-envify',
+98 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\loose-envify',
+98 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\loose-envify.cmd',
+98 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\loose-envify.ps1'
+98 silly reify ]
+99 silly reify mark retired [
+99 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\nanoid',
+99 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\nanoid',
+99 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\nanoid.cmd',
+99 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\nanoid.ps1'
+99 silly reify ]
+100 silly reify mark retired [
+100 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\semver',
+100 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver',
+100 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver.cmd',
+100 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver.ps1'
+100 silly reify ]
+101 silly reify mark retired [
+101 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\typescript',
+101 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsc',
+101 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsc.cmd',
+101 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsc.ps1',
+101 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsserver',
+101 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsserver.cmd',
+101 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsserver.ps1'
+101 silly reify ]
+102 silly reify mark retired [
+102 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\update-browserslist-db',
+102 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\update-browserslist-db',
+102 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\update-browserslist-db.cmd',
+102 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\update-browserslist-db.ps1'
+102 silly reify ]
+103 silly reify moves {
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\aria-hidden': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.aria-hidden-4fdSC1NZ',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\autoprefixer': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.autoprefixer-gU9VCwX9',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\cmdk': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.cmdk-2AOmYBqe',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\d3-format': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.d3-format-KWTwCi5S',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\enhanced-resolve': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.enhanced-resolve-9jQRSkaM',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\fast-equals': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.fast-equals-h3YYxNmw',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\fraction.js': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.fraction.js-vVChu9CY',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\input-otp': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.input-otp-i61PYYHA',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\jiti': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.jiti-mPqQKI9R',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\lucide-react': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.lucide-react-Xui10ABV',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\magic-string': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.magic-string-qPHf6Cb1',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\next': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.next-Qywb72cN',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\next-themes': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.next-themes-0mKUeS9p',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\react-day-picker': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.react-day-picker-iI2QOcvD',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\react-hook-form': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.react-hook-form-LfsPDYGy',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\react-remove-scroll': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.react-remove-scroll-q5qEDhEW',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\react-resizable-panels': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.react-resizable-panels-R6stx4uo',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\recharts': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.recharts-zdPj5Mcs',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\sonner': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.sonner-QxtmkoMu',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\tailwind-merge': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.tailwind-merge-p6gZlBaM',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\tailwindcss': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.tailwindcss-rGIrMO6A',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\tapable': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.tapable-Ocko92iN',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\tw-animate-css': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.tw-animate-css-bWLjyV2w',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\use-sync-external-store': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.use-sync-external-store-T0h5BpLx',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\vaul': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.vaul-3ZjJGTo5',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\zod': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.zod-pnpiPRko',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\dom': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\.dom-pWXKF2OM',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\core': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\.core-I97QBers',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@babel\\runtime': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@babel\\.runtime-SFlSoyLq',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\react-dom': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@floating-ui\\.react-dom-EtfN23CK',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@hookform\\resolvers': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@hookform\\.resolvers-d39j8ut5',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@emnapi\\runtime': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@emnapi\\.runtime-rn6gVXBq',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@next\\env': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@next\\.env-gflaeoGG',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@next\\swc-win32-x64-msvc': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@next\\.swc-win32-x64-msvc-CgXd4QOo',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\number': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.number-iie4dZ6G',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-arrow': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-arrow-5hLnyFrr',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-accordion': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-accordion-7iggfr12',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-aspect-ratio': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-aspect-ratio-k2AfkfSq',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-alert-dialog': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-alert-dialog-cN960wDh',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-collapsible': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-collapsible-fgEgKGQH',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-avatar': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-avatar-O4i1FoUy',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-collection': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-collection-t8iDLrQd',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-checkbox': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-checkbox-Ty8A3d45',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-context-menu': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-context-menu-aYhdkLSu',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-direction': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-direction-qf6kIRK0',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-dropdown-menu': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-dropdown-menu-5ICUgsxY',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-hover-card': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-hover-card-ImOIqZsl',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-label': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-label-gLEXyFMU',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-menu': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-menu-r4sLP8ff',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-menubar': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-menubar-3AFizZUj',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-popover': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-popover-dsopDp1F',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-navigation-menu': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-navigation-menu-YP4muWE4',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-popper': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-popper-lofWEuaG',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-progress': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-progress-QMSkq1kU',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-radio-group': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-radio-group-ykPdJHMV',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-scroll-area': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-scroll-area-1iU5fZVE',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-roving-focus': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-roving-focus-qecfldc7',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-select': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-select-9ug5ag1q',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-separator': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-separator-42Y0L31j',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-slider': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-slider-R4GkhQr6',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-slot': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-slot-K4MPOO5w',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-tabs': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-tabs-vfUoSypK',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-switch': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-switch-J8rmbDJW',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-toast': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-toast-akLSxgXv',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-toggle': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-toggle-CnU5cuCF',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-tooltip': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-tooltip-6nnHrnbw',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-toggle-group': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-toggle-group-I9gNUwNV',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-use-is-hydrated': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-use-is-hydrated-CVfhRCWx',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-use-previous': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-use-previous-oxYmJKmX',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-use-rect': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-use-rect-mTmF9o4T',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-use-size': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-use-size-wwUMA85q',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\rect': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.rect-QS5zpBWE',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\react-visually-hidden': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@radix-ui\\.react-visually-hidden-uL0C4v17',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\node': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\.node-pbqhGyFH',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\oxide': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\.oxide-XxSoKZba',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\postcss': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\.postcss-3gjmNszx',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\oxide-win32-x64-msvc': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\.oxide-win32-x64-msvc-u6UCpmnq',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@vercel\\analytics': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@vercel\\.analytics-JvrEbPRW',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\d3-array': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\.d3-array-GfwANQHB',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\d3-shape': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\.d3-shape-HoMgo2OQ',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\node': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@types\\.node-W0oC5ibX',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\browserslist': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.browserslist-DtlQV4UY',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\browserslist': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.browserslist-SqeT2qrO',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\browserslist.cmd': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.browserslist.cmd-fJiGdmno',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\browserslist.ps1': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.browserslist.ps1-hrJ9oGX7',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\baseline-browser-mapping': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.baseline-browser-mapping-ZMulpryf',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\baseline-browser-mapping': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.baseline-browser-mapping-k1xOg0ov',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\baseline-browser-mapping.cmd': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.baseline-browser-mapping.cmd-6PjC85aY',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\baseline-browser-mapping.ps1': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.baseline-browser-mapping.ps1-auRMESL4',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\loose-envify': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.loose-envify-jGnQhMbF',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\loose-envify': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.loose-envify-xPtK7Crx',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\loose-envify.cmd': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.loose-envify.cmd-X1YBo7R1',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\loose-envify.ps1': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.loose-envify.ps1-vwgksHPQ',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\nanoid': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.nanoid-G2ed2MLg',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\nanoid': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.nanoid-08bgUHd6',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\nanoid.cmd': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.nanoid.cmd-nuba381s',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\nanoid.ps1': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.nanoid.ps1-JxfpwKWf',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\semver': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.semver-vhv0PQXx',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.semver-rihe6kCd',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver.cmd': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.semver.cmd-EXLCWmxh',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver.ps1': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.semver.ps1-R8uRiDq9',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\typescript': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.typescript-THmj0sW1',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsc': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.tsc-4bkDRYqG',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsc.cmd': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.tsc.cmd-LZmBQtlD',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsc.ps1': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.tsc.ps1-8Bu7Kssb',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsserver': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.tsserver-Ca96wR2Q',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsserver.cmd': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.tsserver.cmd-dcT9d41F',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\tsserver.ps1': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.tsserver.ps1-uTbYIQ9V',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\update-browserslist-db': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.update-browserslist-db-mvcDzrrg',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\update-browserslist-db': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.update-browserslist-db-JCnQIJuF',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\update-browserslist-db.cmd': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.update-browserslist-db.cmd-Jnc5R7xM',
+103 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\update-browserslist-db.ps1': 'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\.update-browserslist-db.ps1-BzQPlU5l'
+103 silly reify }
+104 silly audit bulk request {
+104 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+104 silly audit   '@babel/runtime': [ '7.28.6' ],
+104 silly audit   '@date-fns/tz': [ '1.4.1' ],
+104 silly audit   '@emnapi/runtime': [ '1.8.1' ],
+104 silly audit   '@floating-ui/core': [ '1.7.4' ],
+104 silly audit   '@floating-ui/dom': [ '1.7.5' ],
+104 silly audit   '@floating-ui/react-dom': [ '2.1.7' ],
+104 silly audit   '@floating-ui/utils': [ '0.2.10' ],
+104 silly audit   '@hookform/resolvers': [ '3.10.0' ],
+104 silly audit   '@img/colour': [ '1.0.0' ],
+104 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+104 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+104 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+104 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+104 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+104 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+104 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+104 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+104 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+104 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+104 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+104 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+104 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+104 silly audit   '@next/env': [ '16.1.6' ],
+104 silly audit   '@next/swc-darwin-arm64': [ '16.1.6' ],
+104 silly audit   '@next/swc-darwin-x64': [ '16.1.6' ],
+104 silly audit   '@next/swc-linux-arm64-gnu': [ '16.1.6' ],
+104 silly audit   '@next/swc-linux-arm64-musl': [ '16.1.6' ],
+104 silly audit   '@next/swc-linux-x64-gnu': [ '16.1.6' ],
+104 silly audit   '@next/swc-linux-x64-musl': [ '16.1.6' ],
+104 silly audit   '@next/swc-win32-arm64-msvc': [ '16.1.6' ],
+104 silly audit   '@next/swc-win32-x64-msvc': [ '16.1.6' ],
+104 silly audit   '@radix-ui/number': [ '1.1.1' ],
+104 silly audit   '@radix-ui/primitive': [ '1.1.3' ],
+104 silly audit   '@radix-ui/react-accordion': [ '1.2.12' ],
+104 silly audit   '@radix-ui/react-alert-dialog': [ '1.1.15' ],
+104 silly audit   '@radix-ui/react-slot': [ '1.2.3', '1.2.4' ],
+104 silly audit   '@radix-ui/react-arrow': [ '1.1.7' ],
+104 silly audit   '@radix-ui/react-aspect-ratio': [ '1.1.8' ],
+104 silly audit   '@radix-ui/react-primitive': [ '2.1.4', '2.1.3' ],
+104 silly audit   '@radix-ui/react-avatar': [ '1.1.11' ],
+104 silly audit   '@radix-ui/react-context': [ '1.1.3', '1.1.2' ],
+104 silly audit   '@radix-ui/react-checkbox': [ '1.3.3' ],
+104 silly audit   '@radix-ui/react-collapsible': [ '1.1.12' ],
+104 silly audit   '@radix-ui/react-collection': [ '1.1.7' ],
+104 silly audit   '@radix-ui/react-compose-refs': [ '1.1.2' ],
+104 silly audit   '@radix-ui/react-context-menu': [ '2.2.16' ],
+104 silly audit   '@radix-ui/react-dialog': [ '1.1.15' ],
+104 silly audit   '@radix-ui/react-direction': [ '1.1.1' ],
+104 silly audit   '@radix-ui/react-dismissable-layer': [ '1.1.11' ],
+104 silly audit   '@radix-ui/react-dropdown-menu': [ '2.1.16' ],
+104 silly audit   '@radix-ui/react-focus-guards': [ '1.1.3' ],
+104 silly audit   '@radix-ui/react-focus-scope': [ '1.1.7' ],
+104 silly audit   '@radix-ui/react-hover-card': [ '1.1.15' ],
+104 silly audit   '@radix-ui/react-id': [ '1.1.1' ],
+104 silly audit   '@radix-ui/react-label': [ '2.1.8' ],
+104 silly audit   '@radix-ui/react-menu': [ '2.1.16' ],
+104 silly audit   '@radix-ui/react-menubar': [ '1.1.16' ],
+104 silly audit   '@radix-ui/react-navigation-menu': [ '1.2.14' ],
+104 silly audit   '@radix-ui/react-popover': [ '1.1.15' ],
+104 silly audit   '@radix-ui/react-popper': [ '1.2.8' ],
+104 silly audit   '@radix-ui/react-portal': [ '1.1.9' ],
+104 silly audit   '@radix-ui/react-presence': [ '1.1.5' ],
+104 silly audit   '@radix-ui/react-progress': [ '1.1.8' ],
+104 silly audit   '@radix-ui/react-radio-group': [ '1.3.8' ],
+104 silly audit   '@radix-ui/react-roving-focus': [ '1.1.11' ],
+104 silly audit   '@radix-ui/react-scroll-area': [ '1.2.10' ],
+104 silly audit   '@radix-ui/react-select': [ '2.2.6' ],
+104 silly audit   '@radix-ui/react-separator': [ '1.1.8' ],
+104 silly audit   '@radix-ui/react-slider': [ '1.3.6' ],
+104 silly audit   '@radix-ui/react-switch': [ '1.2.6' ],
+104 silly audit   '@radix-ui/react-tabs': [ '1.1.13' ],
+104 silly audit   '@radix-ui/react-toast': [ '1.2.15' ],
+104 silly audit   '@radix-ui/react-toggle': [ '1.1.10' ],
+104 silly audit   '@radix-ui/react-toggle-group': [ '1.1.11' ],
+104 silly audit   '@radix-ui/react-tooltip': [ '1.2.8' ],
+104 silly audit   '@radix-ui/react-use-callback-ref': [ '1.1.1' ],
+104 silly audit   '@radix-ui/react-use-controllable-state': [ '1.2.2' ],
+104 silly audit   '@radix-ui/react-use-effect-event': [ '0.0.2' ],
+104 silly audit   '@radix-ui/react-use-escape-keydown': [ '1.1.1' ],
+104 silly audit   '@radix-ui/react-use-is-hydrated': [ '0.1.0' ],
+104 silly audit   '@radix-ui/react-use-layout-effect': [ '1.1.1' ],
+104 silly audit   '@radix-ui/react-use-previous': [ '1.1.1' ],
+104 silly audit   '@radix-ui/react-use-rect': [ '1.1.1' ],
+104 silly audit   '@radix-ui/react-use-size': [ '1.1.1' ],
+104 silly audit   '@radix-ui/react-visually-hidden': [ '1.2.3' ],
+104 silly audit   '@radix-ui/rect': [ '1.1.1' ],
+104 silly audit   '@swc/helpers': [ '0.5.15' ],
+104 silly audit   '@tailwindcss/node': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-android-arm64': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-darwin-arm64': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-darwin-x64': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-freebsd-x64': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-linux-arm-gnueabihf': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-linux-arm64-gnu': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-linux-arm64-musl': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-linux-x64-gnu': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-linux-x64-musl': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-wasm32-wasi': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-win32-arm64-msvc': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/oxide-win32-x64-msvc': [ '4.2.1' ],
+104 silly audit   '@tailwindcss/postcss': [ '4.2.1' ],
+104 silly audit   '@types/d3-array': [ '3.2.2' ],
+104 silly audit   '@types/d3-color': [ '3.1.3' ],
+104 silly audit   '@types/d3-ease': [ '3.0.2' ],
+104 silly audit   '@types/d3-interpolate': [ '3.0.4' ],
+104 silly audit   '@types/d3-path': [ '3.1.1' ],
+104 silly audit   '@types/d3-scale': [ '4.0.9' ],
+104 silly audit   '@types/d3-shape': [ '3.1.8' ],
+104 silly audit   '@types/d3-time': [ '3.0.4' ],
+104 silly audit   '@types/d3-timer': [ '3.0.2' ],
+104 silly audit   '@types/node': [ '22.19.11' ],
+104 silly audit   '@types/react': [ '19.2.14' ],
+104 silly audit   '@types/react-dom': [ '19.2.3' ],
+104 silly audit   '@vercel/analytics': [ '1.6.1' ],
+104 silly audit   'aria-hidden': [ '1.2.6' ],
+104 silly audit   autoprefixer: [ '10.4.24' ],
+104 silly audit   'baseline-browser-mapping': [ '2.10.0' ],
+104 silly audit   browserslist: [ '4.28.1' ],
+104 silly audit   'caniuse-lite': [ '1.0.30001774' ],
+104 silly audit   'class-variance-authority': [ '0.7.1' ],
+104 silly audit   'client-only': [ '0.0.1' ],
+104 silly audit   clsx: [ '2.1.1' ],
+104 silly audit   cmdk: [ '1.1.1' ],
+104 silly audit   csstype: [ '3.2.3' ],
+104 silly audit   'd3-array': [ '3.2.4' ],
+104 silly audit   'd3-color': [ '3.1.0' ],
+104 silly audit   'd3-ease': [ '3.0.1' ],
+104 silly audit   'd3-format': [ '3.1.2' ],
+104 silly audit   'd3-interpolate': [ '3.0.1' ],
+104 silly audit   'd3-path': [ '3.1.0' ],
+104 silly audit   'd3-scale': [ '4.0.2' ],
+104 silly audit   'd3-shape': [ '3.2.0' ],
+104 silly audit   'd3-time': [ '3.1.0' ],
+104 silly audit   'd3-time-format': [ '4.1.0' ],
+104 silly audit   'd3-timer': [ '3.0.1' ],
+104 silly audit   'date-fns': [ '4.1.0' ],
+104 silly audit   'date-fns-jalali': [ '4.1.0-0' ],
+104 silly audit   'decimal.js-light': [ '2.5.1' ],
+104 silly audit   'detect-libc': [ '2.1.2' ],
+104 silly audit   'detect-node-es': [ '1.1.0' ],
+104 silly audit   'dom-helpers': [ '5.2.1' ],
+104 silly audit   'electron-to-chromium': [ '1.5.302' ],
+104 silly audit   'embla-carousel': [ '8.6.0' ],
+104 silly audit   'embla-carousel-react': [ '8.6.0' ],
+104 silly audit   'embla-carousel-reactive-utils': [ '8.6.0' ],
+104 silly audit   'enhanced-resolve': [ '5.19.0' ],
+104 silly audit   escalade: [ '3.2.0' ],
+104 silly audit   eventemitter3: [ '4.0.7' ],
+104 silly audit   'fast-equals': [ '5.4.0' ],
+104 silly audit   'fraction.js': [ '5.3.4' ],
+104 silly audit   'get-nonce': [ '1.0.1' ],
+104 silly audit   'graceful-fs': [ '4.2.11' ],
+104 silly audit   'input-otp': [ '1.4.2' ],
+104 silly audit   internmap: [ '2.0.3' ],
+104 silly audit   jiti: [ '2.6.1' ],
+104 silly audit   'js-tokens': [ '4.0.0' ],
+104 silly audit   lightningcss: [ '1.31.1' ],
+104 silly audit   'lightningcss-android-arm64': [ '1.31.1' ],
+104 silly audit   'lightningcss-darwin-arm64': [ '1.31.1' ],
+104 silly audit   'lightningcss-darwin-x64': [ '1.31.1' ],
+104 silly audit   'lightningcss-freebsd-x64': [ '1.31.1' ],
+104 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.31.1' ],
+104 silly audit   'lightningcss-linux-arm64-gnu': [ '1.31.1' ],
+104 silly audit   'lightningcss-linux-arm64-musl': [ '1.31.1' ],
+104 silly audit   'lightningcss-linux-x64-gnu': [ '1.31.1' ],
+104 silly audit   'lightningcss-linux-x64-musl': [ '1.31.1' ],
+104 silly audit   'lightningcss-win32-arm64-msvc': [ '1.31.1' ],
+104 silly audit   'lightningcss-win32-x64-msvc': [ '1.31.1' ],
+104 silly audit   lodash: [ '4.17.23' ],
+104 silly audit   'loose-envify': [ '1.4.0' ],
+104 silly audit   'lucide-react': [ '0.564.0' ],
+104 silly audit   'magic-string': [ '0.30.21' ],
+104 silly audit   nanoid: [ '3.3.11' ],
+104 silly audit   next: [ '16.1.6' ],
+104 silly audit   'next-themes': [ '0.4.6' ],
+104 silly audit   postcss: [ '8.4.31', '8.5.6' ],
+104 silly audit   'node-releases': [ '2.0.27' ],
+104 silly audit   'object-assign': [ '4.1.1' ],
+104 silly audit   picocolors: [ '1.1.1' ],
+104 silly audit   'postcss-value-parser': [ '4.2.0' ],
+104 silly audit   'prop-types': [ '15.8.1' ],
+104 silly audit   'react-is': [ '16.13.1', '18.3.1' ],
+104 silly audit   react: [ '19.2.4' ],
+104 silly audit   'react-day-picker': [ '9.13.2' ],
+104 silly audit   'react-dom': [ '19.2.4' ],
+104 silly audit   'react-hook-form': [ '7.71.2' ],
+104 silly audit   'react-remove-scroll': [ '2.7.2' ],
+104 silly audit   'react-remove-scroll-bar': [ '2.3.8' ],
+104 silly audit   'react-resizable-panels': [ '2.1.9' ],
+104 silly audit   'react-smooth': [ '4.0.4' ],
+104 silly audit   'react-style-singleton': [ '2.2.3' ],
+104 silly audit   'react-transition-group': [ '4.4.5' ],
+104 silly audit   recharts: [ '2.15.0' ],
+104 silly audit   'recharts-scale': [ '0.4.5' ],
+104 silly audit   scheduler: [ '0.27.0' ],
+104 silly audit   semver: [ '7.7.4' ],
+104 silly audit   sharp: [ '0.34.5' ],
+104 silly audit   sonner: [ '1.7.4' ],
+104 silly audit   'source-map-js': [ '1.2.1' ],
+104 silly audit   'styled-jsx': [ '5.1.6' ],
+104 silly audit   'tailwind-merge': [ '3.5.0' ],
+104 silly audit   tailwindcss: [ '4.2.1' ],
+104 silly audit   tapable: [ '2.3.0' ],
+104 silly audit   'tiny-invariant': [ '1.3.3' ],
+104 silly audit   tslib: [ '2.8.1' ],
+104 silly audit   'tw-animate-css': [ '1.3.3' ],
+104 silly audit   typescript: [ '5.7.3' ],
+104 silly audit   'undici-types': [ '6.21.0' ],
+104 silly audit   'update-browserslist-db': [ '1.2.3' ],
+104 silly audit   'use-callback-ref': [ '1.3.3' ],
+104 silly audit   'use-sidecar': [ '1.1.3' ],
+104 silly audit   'use-sync-external-store': [ '1.6.0' ],
+104 silly audit   vaul: [ '1.1.2' ],
+104 silly audit   'victory-vendor': [ '36.9.2' ],
+104 silly audit   zod: [ '3.25.76' ]
+104 silly audit }
+105 http cache update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz 1ms (cache hit)
+106 http cache typescript@https://registry.npmjs.org/typescript/-/typescript-5.7.3.tgz 0ms (cache hit)
+107 http cache semver@https://registry.npmjs.org/semver/-/semver-7.7.4.tgz 0ms (cache hit)
+108 http cache baseline-browser-mapping@https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.0.tgz 0ms (cache hit)
+109 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 0ms (cache hit)
+110 http cache loose-envify@https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz 1ms (cache hit)
+111 http cache browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz 0ms (cache hit)
+112 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-22.19.11.tgz 0ms (cache hit)
+113 http cache @types/d3-shape@https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.8.tgz 0ms (cache hit)
+114 http cache @types/d3-array@https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.2.tgz 0ms (cache hit)
+115 http cache @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.2.1.tgz 0ms (cache hit)
+116 http cache @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.2.1.tgz 0ms (cache hit)
+117 http cache @vercel/analytics@https://registry.npmjs.org/@vercel/analytics/-/analytics-1.6.1.tgz 0ms (cache hit)
+118 http cache @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.2.1.tgz 0ms (cache hit)
+119 http cache @tailwindcss/postcss@https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.2.1.tgz 0ms (cache hit)
+120 http cache @radix-ui/react-visually-hidden@https://registry.npmjs.org/@radix-ui/react-visually-hidden/-/react-visually-hidden-1.2.3.tgz 0ms (cache hit)
+121 http cache @radix-ui/react-use-size@https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.1.tgz 0ms (cache hit)
+122 http cache @radix-ui/rect@https://registry.npmjs.org/@radix-ui/rect/-/rect-1.1.1.tgz 0ms (cache hit)
+123 http cache @radix-ui/react-use-rect@https://registry.npmjs.org/@radix-ui/react-use-rect/-/react-use-rect-1.1.1.tgz 0ms (cache hit)
+124 http cache @radix-ui/react-use-is-hydrated@https://registry.npmjs.org/@radix-ui/react-use-is-hydrated/-/react-use-is-hydrated-0.1.0.tgz 0ms (cache hit)
+125 http cache @radix-ui/react-use-previous@https://registry.npmjs.org/@radix-ui/react-use-previous/-/react-use-previous-1.1.1.tgz 0ms (cache hit)
+126 http cache @radix-ui/react-toggle-group@https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.1.11.tgz 0ms (cache hit)
+127 http cache @radix-ui/react-toggle@https://registry.npmjs.org/@radix-ui/react-toggle/-/react-toggle-1.1.10.tgz 1ms (cache hit)
+128 http cache @radix-ui/react-tooltip@https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.2.8.tgz 0ms (cache hit)
+129 http cache @radix-ui/react-switch@https://registry.npmjs.org/@radix-ui/react-switch/-/react-switch-1.2.6.tgz 0ms (cache hit)
+130 http cache @radix-ui/react-toast@https://registry.npmjs.org/@radix-ui/react-toast/-/react-toast-1.2.15.tgz 0ms (cache hit)
+131 http cache @radix-ui/react-tabs@https://registry.npmjs.org/@radix-ui/react-tabs/-/react-tabs-1.1.13.tgz 0ms (cache hit)
+132 http cache @radix-ui/react-slider@https://registry.npmjs.org/@radix-ui/react-slider/-/react-slider-1.3.6.tgz 0ms (cache hit)
+133 http cache @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.4.tgz 0ms (cache hit)
+134 http cache @radix-ui/react-roving-focus@https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.1.11.tgz 0ms (cache hit)
+135 http cache @radix-ui/react-separator@https://registry.npmjs.org/@radix-ui/react-separator/-/react-separator-1.1.8.tgz 0ms (cache hit)
+136 http cache @radix-ui/react-select@https://registry.npmjs.org/@radix-ui/react-select/-/react-select-2.2.6.tgz 0ms (cache hit)
+137 http cache @radix-ui/react-progress@https://registry.npmjs.org/@radix-ui/react-progress/-/react-progress-1.1.8.tgz 0ms (cache hit)
+138 http cache @radix-ui/react-scroll-area@https://registry.npmjs.org/@radix-ui/react-scroll-area/-/react-scroll-area-1.2.10.tgz 0ms (cache hit)
+139 http cache @radix-ui/react-radio-group@https://registry.npmjs.org/@radix-ui/react-radio-group/-/react-radio-group-1.3.8.tgz 0ms (cache hit)
+140 http cache @radix-ui/react-popper@https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.2.8.tgz 0ms (cache hit)
+141 http cache @radix-ui/react-navigation-menu@https://registry.npmjs.org/@radix-ui/react-navigation-menu/-/react-navigation-menu-1.2.14.tgz 0ms (cache hit)
+142 http cache @radix-ui/react-menubar@https://registry.npmjs.org/@radix-ui/react-menubar/-/react-menubar-1.1.16.tgz 0ms (cache hit)
+143 http cache @radix-ui/react-menu@https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.1.16.tgz 0ms (cache hit)
+144 http cache @radix-ui/react-label@https://registry.npmjs.org/@radix-ui/react-label/-/react-label-2.1.8.tgz 0ms (cache hit)
+145 http cache @radix-ui/react-popover@https://registry.npmjs.org/@radix-ui/react-popover/-/react-popover-1.1.15.tgz 0ms (cache hit)
+146 http cache @radix-ui/react-dropdown-menu@https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.1.16.tgz 0ms (cache hit)
+147 http cache @radix-ui/react-direction@https://registry.npmjs.org/@radix-ui/react-direction/-/react-direction-1.1.1.tgz 0ms (cache hit)
+148 http cache @radix-ui/react-hover-card@https://registry.npmjs.org/@radix-ui/react-hover-card/-/react-hover-card-1.1.15.tgz 0ms (cache hit)
+149 http cache @radix-ui/react-context-menu@https://registry.npmjs.org/@radix-ui/react-context-menu/-/react-context-menu-2.2.16.tgz 0ms (cache hit)
+150 http cache @radix-ui/react-checkbox@https://registry.npmjs.org/@radix-ui/react-checkbox/-/react-checkbox-1.3.3.tgz 0ms (cache hit)
+151 http cache @radix-ui/react-avatar@https://registry.npmjs.org/@radix-ui/react-avatar/-/react-avatar-1.1.11.tgz 0ms (cache hit)
+152 http cache @radix-ui/react-collection@https://registry.npmjs.org/@radix-ui/react-collection/-/react-collection-1.1.7.tgz 0ms (cache hit)
+153 http cache @radix-ui/react-aspect-ratio@https://registry.npmjs.org/@radix-ui/react-aspect-ratio/-/react-aspect-ratio-1.1.8.tgz 0ms (cache hit)
+154 http cache @radix-ui/react-collapsible@https://registry.npmjs.org/@radix-ui/react-collapsible/-/react-collapsible-1.1.12.tgz 0ms (cache hit)
+155 http cache @next/swc-win32-x64-msvc@https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.1.6.tgz 0ms (cache hit)
+156 http cache @radix-ui/react-arrow@https://registry.npmjs.org/@radix-ui/react-arrow/-/react-arrow-1.1.7.tgz 0ms (cache hit)
+157 http cache @radix-ui/react-alert-dialog@https://registry.npmjs.org/@radix-ui/react-alert-dialog/-/react-alert-dialog-1.1.15.tgz 0ms (cache hit)
+158 http cache @next/env@https://registry.npmjs.org/@next/env/-/env-16.1.6.tgz 0ms (cache hit)
+159 http cache @hookform/resolvers@https://registry.npmjs.org/@hookform/resolvers/-/resolvers-3.10.0.tgz 0ms (cache hit)
+160 http cache @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.8.1.tgz 0ms (cache hit)
+161 http cache @babel/runtime@https://registry.npmjs.org/@babel/runtime/-/runtime-7.28.6.tgz 0ms (cache hit)
+162 http cache zod@https://registry.npmjs.org/zod/-/zod-3.25.76.tgz 0ms (cache hit)
+163 http cache @radix-ui/react-accordion@https://registry.npmjs.org/@radix-ui/react-accordion/-/react-accordion-1.2.12.tgz 0ms (cache hit)
+164 http cache @floating-ui/dom@https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.5.tgz 0ms (cache hit)
+165 http cache vaul@https://registry.npmjs.org/vaul/-/vaul-1.1.2.tgz 0ms (cache hit)
+166 http cache @radix-ui/number@https://registry.npmjs.org/@radix-ui/number/-/number-1.1.1.tgz 1ms (cache hit)
+167 http cache use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz 0ms (cache hit)
+168 http cache @floating-ui/react-dom@https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.7.tgz 0ms (cache hit)
+169 http cache tapable@https://registry.npmjs.org/tapable/-/tapable-2.3.0.tgz 0ms (cache hit)
+170 http cache @floating-ui/core@https://registry.npmjs.org/@floating-ui/core/-/core-1.7.4.tgz 0ms (cache hit)
+171 http cache tw-animate-css@https://registry.npmjs.org/tw-animate-css/-/tw-animate-css-1.3.3.tgz 0ms (cache hit)
+172 http cache tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.2.1.tgz 0ms (cache hit)
+173 http cache sonner@https://registry.npmjs.org/sonner/-/sonner-1.7.4.tgz 0ms (cache hit)
+174 http cache react-resizable-panels@https://registry.npmjs.org/react-resizable-panels/-/react-resizable-panels-2.1.9.tgz 0ms (cache hit)
+175 http cache tailwind-merge@https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-3.5.0.tgz 0ms (cache hit)
+176 http cache recharts@https://registry.npmjs.org/recharts/-/recharts-2.15.0.tgz 0ms (cache hit)
+177 http cache react-hook-form@https://registry.npmjs.org/react-hook-form/-/react-hook-form-7.71.2.tgz 0ms (cache hit)
+178 http cache react-remove-scroll@https://registry.npmjs.org/react-remove-scroll/-/react-remove-scroll-2.7.2.tgz 0ms (cache hit)
+179 http cache next@https://registry.npmjs.org/next/-/next-16.1.6.tgz 0ms (cache hit)
+180 http cache react-day-picker@https://registry.npmjs.org/react-day-picker/-/react-day-picker-9.13.2.tgz 0ms (cache hit)
+181 http cache magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz 0ms (cache hit)
+182 http cache lucide-react@https://registry.npmjs.org/lucide-react/-/lucide-react-0.564.0.tgz 0ms (cache hit)
+183 http cache next-themes@https://registry.npmjs.org/next-themes/-/next-themes-0.4.6.tgz 0ms (cache hit)
+184 http cache input-otp@https://registry.npmjs.org/input-otp/-/input-otp-1.4.2.tgz 0ms (cache hit)
+185 http cache jiti@https://registry.npmjs.org/jiti/-/jiti-2.6.1.tgz 0ms (cache hit)
+186 http cache fast-equals@https://registry.npmjs.org/fast-equals/-/fast-equals-5.4.0.tgz 0ms (cache hit)
+187 http cache fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-5.3.4.tgz 0ms (cache hit)
+188 http cache enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.19.0.tgz 0ms (cache hit)
+189 http cache cmdk@https://registry.npmjs.org/cmdk/-/cmdk-1.1.1.tgz 0ms (cache hit)
+190 http cache d3-format@https://registry.npmjs.org/d3-format/-/d3-format-3.1.2.tgz 0ms (cache hit)
+191 http cache @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz 0ms (cache hit)
+192 http cache @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz 0ms (cache hit)
+193 http cache aria-hidden@https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz 0ms (cache hit)
+194 http cache @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz 0ms (cache hit)
+195 http cache autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.24.tgz 0ms (cache hit)
+196 http cache @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz 0ms (cache hit)
+197 http cache @radix-ui/react-context@https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.1.3.tgz 0ms (cache hit)
+198 http cache @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz 0ms (cache hit)
+199 http cache @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz 0ms (cache hit)
+200 http cache @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz 0ms (cache hit)
+201 http cache @radix-ui/react-context@https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.1.3.tgz 0ms (cache hit)
+202 http cache @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz 0ms (cache hit)
+203 http cache @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz 0ms (cache hit)
+204 http cache @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz 0ms (cache hit)
+205 silly tarball no local data for update-browserslist-db@https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz. Extracting by manifest.
+206 http cache @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz 0ms (cache hit)
+207 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-5.7.3.tgz. Extracting by manifest.
+208 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.31.tgz 0ms (cache hit)
+209 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.7.4.tgz. Extracting by manifest.
+210 silly tarball no local data for baseline-browser-mapping@https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.0.tgz. Extracting by manifest.
+211 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+212 silly tarball no local data for loose-envify@https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz. Extracting by manifest.
+213 silly tarball no local data for browserslist@https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz. Extracting by manifest.
+214 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-22.19.11.tgz. Extracting by manifest.
+215 silly tarball no local data for @types/d3-shape@https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.8.tgz. Extracting by manifest.
+216 silly tarball no local data for @types/d3-array@https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.2.tgz. Extracting by manifest.
+217 silly tarball no local data for @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.2.1.tgz. Extracting by manifest.
+218 silly tarball no local data for @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.2.1.tgz. Extracting by manifest.
+219 silly tarball no local data for @vercel/analytics@https://registry.npmjs.org/@vercel/analytics/-/analytics-1.6.1.tgz. Extracting by manifest.
+220 silly tarball no local data for @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.2.1.tgz. Extracting by manifest.
+221 silly tarball no local data for @tailwindcss/postcss@https://registry.npmjs.org/@tailwindcss/postcss/-/postcss-4.2.1.tgz. Extracting by manifest.
+222 silly tarball no local data for @radix-ui/react-visually-hidden@https://registry.npmjs.org/@radix-ui/react-visually-hidden/-/react-visually-hidden-1.2.3.tgz. Extracting by manifest.
+223 silly tarball no local data for @radix-ui/react-use-size@https://registry.npmjs.org/@radix-ui/react-use-size/-/react-use-size-1.1.1.tgz. Extracting by manifest.
+224 silly tarball no local data for @radix-ui/rect@https://registry.npmjs.org/@radix-ui/rect/-/rect-1.1.1.tgz. Extracting by manifest.
+225 silly tarball no local data for @radix-ui/react-use-rect@https://registry.npmjs.org/@radix-ui/react-use-rect/-/react-use-rect-1.1.1.tgz. Extracting by manifest.
+226 silly tarball no local data for @radix-ui/react-use-is-hydrated@https://registry.npmjs.org/@radix-ui/react-use-is-hydrated/-/react-use-is-hydrated-0.1.0.tgz. Extracting by manifest.
+227 silly tarball no local data for @radix-ui/react-use-previous@https://registry.npmjs.org/@radix-ui/react-use-previous/-/react-use-previous-1.1.1.tgz. Extracting by manifest.
+228 silly tarball no local data for @radix-ui/react-toggle-group@https://registry.npmjs.org/@radix-ui/react-toggle-group/-/react-toggle-group-1.1.11.tgz. Extracting by manifest.
+229 silly tarball no local data for @radix-ui/react-toggle@https://registry.npmjs.org/@radix-ui/react-toggle/-/react-toggle-1.1.10.tgz. Extracting by manifest.
+230 silly tarball no local data for @radix-ui/react-tooltip@https://registry.npmjs.org/@radix-ui/react-tooltip/-/react-tooltip-1.2.8.tgz. Extracting by manifest.
+231 silly tarball no local data for @radix-ui/react-switch@https://registry.npmjs.org/@radix-ui/react-switch/-/react-switch-1.2.6.tgz. Extracting by manifest.
+232 silly tarball no local data for @radix-ui/react-toast@https://registry.npmjs.org/@radix-ui/react-toast/-/react-toast-1.2.15.tgz. Extracting by manifest.
+233 silly tarball no local data for @radix-ui/react-tabs@https://registry.npmjs.org/@radix-ui/react-tabs/-/react-tabs-1.1.13.tgz. Extracting by manifest.
+234 silly tarball no local data for @radix-ui/react-slider@https://registry.npmjs.org/@radix-ui/react-slider/-/react-slider-1.3.6.tgz. Extracting by manifest.
+235 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.4.tgz. Extracting by manifest.
+236 silly tarball no local data for @radix-ui/react-roving-focus@https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.1.11.tgz. Extracting by manifest.
+237 silly tarball no local data for @radix-ui/react-separator@https://registry.npmjs.org/@radix-ui/react-separator/-/react-separator-1.1.8.tgz. Extracting by manifest.
+238 silly tarball no local data for @radix-ui/react-select@https://registry.npmjs.org/@radix-ui/react-select/-/react-select-2.2.6.tgz. Extracting by manifest.
+239 silly tarball no local data for @radix-ui/react-progress@https://registry.npmjs.org/@radix-ui/react-progress/-/react-progress-1.1.8.tgz. Extracting by manifest.
+240 silly tarball no local data for @radix-ui/react-scroll-area@https://registry.npmjs.org/@radix-ui/react-scroll-area/-/react-scroll-area-1.2.10.tgz. Extracting by manifest.
+241 silly tarball no local data for @radix-ui/react-radio-group@https://registry.npmjs.org/@radix-ui/react-radio-group/-/react-radio-group-1.3.8.tgz. Extracting by manifest.
+242 silly tarball no local data for @radix-ui/react-popper@https://registry.npmjs.org/@radix-ui/react-popper/-/react-popper-1.2.8.tgz. Extracting by manifest.
+243 silly tarball no local data for @radix-ui/react-navigation-menu@https://registry.npmjs.org/@radix-ui/react-navigation-menu/-/react-navigation-menu-1.2.14.tgz. Extracting by manifest.
+244 silly tarball no local data for @radix-ui/react-menubar@https://registry.npmjs.org/@radix-ui/react-menubar/-/react-menubar-1.1.16.tgz. Extracting by manifest.
+245 silly tarball no local data for @radix-ui/react-menu@https://registry.npmjs.org/@radix-ui/react-menu/-/react-menu-2.1.16.tgz. Extracting by manifest.
+246 silly tarball no local data for @radix-ui/react-label@https://registry.npmjs.org/@radix-ui/react-label/-/react-label-2.1.8.tgz. Extracting by manifest.
+247 silly tarball no local data for @radix-ui/react-popover@https://registry.npmjs.org/@radix-ui/react-popover/-/react-popover-1.1.15.tgz. Extracting by manifest.
+248 silly tarball no local data for @radix-ui/react-dropdown-menu@https://registry.npmjs.org/@radix-ui/react-dropdown-menu/-/react-dropdown-menu-2.1.16.tgz. Extracting by manifest.
+249 silly tarball no local data for @radix-ui/react-direction@https://registry.npmjs.org/@radix-ui/react-direction/-/react-direction-1.1.1.tgz. Extracting by manifest.
+250 silly tarball no local data for @radix-ui/react-hover-card@https://registry.npmjs.org/@radix-ui/react-hover-card/-/react-hover-card-1.1.15.tgz. Extracting by manifest.
+251 silly tarball no local data for @radix-ui/react-context-menu@https://registry.npmjs.org/@radix-ui/react-context-menu/-/react-context-menu-2.2.16.tgz. Extracting by manifest.
+252 silly tarball no local data for @radix-ui/react-checkbox@https://registry.npmjs.org/@radix-ui/react-checkbox/-/react-checkbox-1.3.3.tgz. Extracting by manifest.
+253 silly tarball no local data for @radix-ui/react-avatar@https://registry.npmjs.org/@radix-ui/react-avatar/-/react-avatar-1.1.11.tgz. Extracting by manifest.
+254 silly tarball no local data for @radix-ui/react-collection@https://registry.npmjs.org/@radix-ui/react-collection/-/react-collection-1.1.7.tgz. Extracting by manifest.
+255 silly tarball no local data for @radix-ui/react-aspect-ratio@https://registry.npmjs.org/@radix-ui/react-aspect-ratio/-/react-aspect-ratio-1.1.8.tgz. Extracting by manifest.
+256 silly tarball no local data for @radix-ui/react-collapsible@https://registry.npmjs.org/@radix-ui/react-collapsible/-/react-collapsible-1.1.12.tgz. Extracting by manifest.
+257 silly tarball no local data for @next/swc-win32-x64-msvc@https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.1.6.tgz. Extracting by manifest.
+258 silly tarball no local data for @radix-ui/react-arrow@https://registry.npmjs.org/@radix-ui/react-arrow/-/react-arrow-1.1.7.tgz. Extracting by manifest.
+259 silly tarball no local data for @radix-ui/react-alert-dialog@https://registry.npmjs.org/@radix-ui/react-alert-dialog/-/react-alert-dialog-1.1.15.tgz. Extracting by manifest.
+260 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-16.1.6.tgz. Extracting by manifest.
+261 silly tarball no local data for @hookform/resolvers@https://registry.npmjs.org/@hookform/resolvers/-/resolvers-3.10.0.tgz. Extracting by manifest.
+262 silly tarball no local data for @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.8.1.tgz. Extracting by manifest.
+263 silly tarball no local data for @babel/runtime@https://registry.npmjs.org/@babel/runtime/-/runtime-7.28.6.tgz. Extracting by manifest.
+264 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-3.25.76.tgz. Extracting by manifest.
+265 silly tarball no local data for @radix-ui/react-accordion@https://registry.npmjs.org/@radix-ui/react-accordion/-/react-accordion-1.2.12.tgz. Extracting by manifest.
+266 silly tarball no local data for @floating-ui/dom@https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.5.tgz. Extracting by manifest.
+267 silly tarball no local data for vaul@https://registry.npmjs.org/vaul/-/vaul-1.1.2.tgz. Extracting by manifest.
+268 silly tarball no local data for @radix-ui/number@https://registry.npmjs.org/@radix-ui/number/-/number-1.1.1.tgz. Extracting by manifest.
+269 silly tarball no local data for use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz. Extracting by manifest.
+270 silly tarball no local data for @floating-ui/react-dom@https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.7.tgz. Extracting by manifest.
+271 silly tarball no local data for tapable@https://registry.npmjs.org/tapable/-/tapable-2.3.0.tgz. Extracting by manifest.
+272 silly tarball no local data for @floating-ui/core@https://registry.npmjs.org/@floating-ui/core/-/core-1.7.4.tgz. Extracting by manifest.
+273 silly tarball no local data for tw-animate-css@https://registry.npmjs.org/tw-animate-css/-/tw-animate-css-1.3.3.tgz. Extracting by manifest.
+274 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.2.1.tgz. Extracting by manifest.
+275 silly tarball no local data for sonner@https://registry.npmjs.org/sonner/-/sonner-1.7.4.tgz. Extracting by manifest.
+276 silly tarball no local data for react-resizable-panels@https://registry.npmjs.org/react-resizable-panels/-/react-resizable-panels-2.1.9.tgz. Extracting by manifest.
+277 silly tarball no local data for tailwind-merge@https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-3.5.0.tgz. Extracting by manifest.
+278 silly tarball no local data for recharts@https://registry.npmjs.org/recharts/-/recharts-2.15.0.tgz. Extracting by manifest.
+279 silly tarball no local data for react-hook-form@https://registry.npmjs.org/react-hook-form/-/react-hook-form-7.71.2.tgz. Extracting by manifest.
+280 silly tarball no local data for react-remove-scroll@https://registry.npmjs.org/react-remove-scroll/-/react-remove-scroll-2.7.2.tgz. Extracting by manifest.
+281 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-16.1.6.tgz. Extracting by manifest.
+282 silly tarball no local data for react-day-picker@https://registry.npmjs.org/react-day-picker/-/react-day-picker-9.13.2.tgz. Extracting by manifest.
+283 silly tarball no local data for magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz. Extracting by manifest.
+284 silly tarball no local data for lucide-react@https://registry.npmjs.org/lucide-react/-/lucide-react-0.564.0.tgz. Extracting by manifest.
+285 silly tarball no local data for next-themes@https://registry.npmjs.org/next-themes/-/next-themes-0.4.6.tgz. Extracting by manifest.
+286 silly tarball no local data for input-otp@https://registry.npmjs.org/input-otp/-/input-otp-1.4.2.tgz. Extracting by manifest.
+287 silly tarball no local data for jiti@https://registry.npmjs.org/jiti/-/jiti-2.6.1.tgz. Extracting by manifest.
+288 silly tarball no local data for fast-equals@https://registry.npmjs.org/fast-equals/-/fast-equals-5.4.0.tgz. Extracting by manifest.
+289 silly tarball no local data for fraction.js@https://registry.npmjs.org/fraction.js/-/fraction.js-5.3.4.tgz. Extracting by manifest.
+290 silly tarball no local data for enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.19.0.tgz. Extracting by manifest.
+291 silly tarball no local data for cmdk@https://registry.npmjs.org/cmdk/-/cmdk-1.1.1.tgz. Extracting by manifest.
+292 silly tarball no local data for d3-format@https://registry.npmjs.org/d3-format/-/d3-format-3.1.2.tgz. Extracting by manifest.
+293 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz. Extracting by manifest.
+294 silly tarball no local data for @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz. Extracting by manifest.
+295 silly tarball no local data for aria-hidden@https://registry.npmjs.org/aria-hidden/-/aria-hidden-1.2.6.tgz. Extracting by manifest.
+296 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz. Extracting by manifest.
+297 silly tarball no local data for autoprefixer@https://registry.npmjs.org/autoprefixer/-/autoprefixer-10.4.24.tgz. Extracting by manifest.
+298 silly tarball no local data for @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz. Extracting by manifest.
+299 silly tarball no local data for @radix-ui/react-context@https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.1.3.tgz. Extracting by manifest.
+300 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz. Extracting by manifest.
+301 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz. Extracting by manifest.
+302 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz. Extracting by manifest.
+303 silly tarball no local data for @radix-ui/react-context@https://registry.npmjs.org/@radix-ui/react-context/-/react-context-1.1.3.tgz. Extracting by manifest.
+304 silly tarball no local data for @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz. Extracting by manifest.
+305 silly tarball no local data for @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz. Extracting by manifest.
+306 silly tarball no local data for @radix-ui/react-primitive@https://registry.npmjs.org/@radix-ui/react-primitive/-/react-primitive-2.1.4.tgz. Extracting by manifest.
+307 silly tarball no local data for @radix-ui/react-slot@https://registry.npmjs.org/@radix-ui/react-slot/-/react-slot-1.2.3.tgz. Extracting by manifest.
+308 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.31.tgz. Extracting by manifest.
+309 verbose audit error FetchError: request to https://registry.npmjs.org/-/npm/v1/security/advisories/bulk failed, reason: 
+309 verbose audit error     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+309 verbose audit error     at ClientRequest.emit (node:events:508:28)
+309 verbose audit error     at emitErrorEvent (node:_http_client:108:11)
+309 verbose audit error     at _destroy (node:_http_client:963:9)
+309 verbose audit error     at onSocketNT (node:_http_client:983:5)
+309 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+309 verbose audit error   code: 'EACCES',
+309 verbose audit error   errno: 'EACCES',
+309 verbose audit error   type: 'system'
+309 verbose audit error }
+310 silly audit error undefined
+311 silly audit report null
+312 http fetch GET https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz attempt 1 failed with EACCES
+313 http fetch GET https://registry.npmjs.org/typescript/-/typescript-5.7.3.tgz attempt 1 failed with EACCES
+314 http fetch GET https://registry.npmjs.org/semver/-/semver-7.7.4.tgz attempt 1 failed with EACCES
+315 http fetch GET https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.0.tgz attempt 1 failed with EACCES
+316 http fetch GET https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz attempt 1 failed with EACCES
+317 http fetch GET https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz attempt 1 failed with EACCES
+318 http fetch GET https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz attempt 1 failed with EACCES
+319 http fetch GET https://registry.npmjs.org/@types/node/-/node-22.19.11.tgz attempt 1 failed with EACCES
+320 http fetch GET https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.8.tgz attempt 1 failed with EACCES
+321 http fetch GET https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.2.tgz attempt 1 failed with EACCES
+322 http fetch GET https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.2.1.tgz attempt 1 failed with EACCES
+323 http fetch GET https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.2.1.tgz attempt 1 failed with EACCES
+324 http fetch GET https://registry.npmjs.org/@vercel/analytics/-/analytics-1.6.1.tgz attempt 1 failed with EACCES
+325 http fetch GET https://registry.npmjs.org/@tailwindcss/node/-/node-4.2.1.tgz attempt 1 failed with EACCES
+326 http fetch GET https://registry.npmjs.org/npm attempt 2 failed with EACCES
+327 http fetch GET https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz attempt 2 failed with EACCES
+328 http fetch GET https://registry.npmjs.org/typescript/-/typescript-5.7.3.tgz attempt 2 failed with EACCES
+329 http fetch GET https://registry.npmjs.org/semver/-/semver-7.7.4.tgz attempt 2 failed with EACCES
+330 http fetch GET https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.0.tgz attempt 2 failed with EACCES
+331 http fetch GET https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz attempt 2 failed with EACCES
+332 http fetch GET https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz attempt 2 failed with EACCES
+333 http fetch GET https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz attempt 2 failed with EACCES
+334 http fetch GET https://registry.npmjs.org/@types/node/-/node-22.19.11.tgz attempt 2 failed with EACCES
+335 http fetch GET https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.8.tgz attempt 2 failed with EACCES
+336 http fetch GET https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.2.tgz attempt 2 failed with EACCES
+337 http fetch GET https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.2.1.tgz attempt 2 failed with EACCES
+338 http fetch GET https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.2.1.tgz attempt 2 failed with EACCES
+339 http fetch GET https://registry.npmjs.org/@vercel/analytics/-/analytics-1.6.1.tgz attempt 2 failed with EACCES
+340 http fetch GET https://registry.npmjs.org/@tailwindcss/node/-/node-4.2.1.tgz attempt 2 failed with EACCES
+341 http fetch GET https://registry.npmjs.org/npm attempt 3 failed with EACCES
+342 http fetch GET https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz attempt 3 failed with EACCES
+343 http fetch GET https://registry.npmjs.org/typescript/-/typescript-5.7.3.tgz attempt 3 failed with EACCES
+344 http fetch GET https://registry.npmjs.org/semver/-/semver-7.7.4.tgz attempt 3 failed with EACCES
+345 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\semver
+346 silly reify mark deleted [
+346 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\semver',
+346 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver',
+346 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver.cmd',
+346 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\.bin\\semver.ps1'
+346 silly reify ]
+347 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\sharp
+348 silly reify mark deleted [
+348 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\sharp'
+348 silly reify ]
+349 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\colour
+350 silly reify mark deleted [
+350 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\colour'
+350 silly reify ]
+351 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-darwin-arm64
+352 silly reify mark deleted [
+352 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-darwin-arm64'
+352 silly reify ]
+353 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-darwin-x64
+354 silly reify mark deleted [
+354 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-darwin-x64'
+354 silly reify ]
+355 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-darwin-arm64
+356 silly reify mark deleted [
+356 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+356 silly reify ]
+357 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-darwin-x64
+358 silly reify mark deleted [
+358 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-darwin-x64'
+358 silly reify ]
+359 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-linux-arm
+360 silly reify mark deleted [
+360 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-linux-arm'
+360 silly reify ]
+361 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-linux-arm64
+362 silly reify mark deleted [
+362 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-linux-arm64'
+362 silly reify ]
+363 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-linux-ppc64
+364 silly reify mark deleted [
+364 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+364 silly reify ]
+365 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-linux-riscv64
+366 silly reify mark deleted [
+366 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+366 silly reify ]
+367 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-linux-s390x
+368 silly reify mark deleted [
+368 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-linux-s390x'
+368 silly reify ]
+369 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-linux-x64
+370 silly reify mark deleted [
+370 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-linux-x64'
+370 silly reify ]
+371 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-linuxmusl-arm64
+372 silly reify mark deleted [
+372 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+372 silly reify ]
+373 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-libvips-linuxmusl-x64
+374 silly reify mark deleted [
+374 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+374 silly reify ]
+375 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-linux-arm
+376 silly reify mark deleted [
+376 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-linux-arm'
+376 silly reify ]
+377 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-linux-arm64
+378 silly reify mark deleted [
+378 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-linux-arm64'
+378 silly reify ]
+379 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-linux-ppc64
+380 silly reify mark deleted [
+380 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-linux-ppc64'
+380 silly reify ]
+381 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-linux-riscv64
+382 silly reify mark deleted [
+382 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-linux-riscv64'
+382 silly reify ]
+383 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-linux-s390x
+384 silly reify mark deleted [
+384 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-linux-s390x'
+384 silly reify ]
+385 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-linux-x64
+386 silly reify mark deleted [
+386 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-linux-x64'
+386 silly reify ]
+387 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-linuxmusl-arm64
+388 silly reify mark deleted [
+388 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-linuxmusl-arm64'
+388 silly reify ]
+389 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-linuxmusl-x64
+390 silly reify mark deleted [
+390 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-linuxmusl-x64'
+390 silly reify ]
+391 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-wasm32
+392 silly reify mark deleted [
+392 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-wasm32'
+392 silly reify ]
+393 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-win32-arm64
+394 silly reify mark deleted [
+394 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-win32-arm64'
+394 silly reify ]
+395 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-win32-ia32
+396 silly reify mark deleted [
+396 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-win32-ia32'
+396 silly reify ]
+397 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@img\sharp-win32-x64
+398 silly reify mark deleted [
+398 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@img\\sharp-win32-x64'
+398 silly reify ]
+399 http fetch GET https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.0.tgz attempt 3 failed with EACCES
+400 http fetch GET https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz attempt 3 failed with EACCES
+401 http fetch GET https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz attempt 3 failed with EACCES
+402 http fetch GET https://registry.npmjs.org/browserslist/-/browserslist-4.28.1.tgz attempt 3 failed with EACCES
+403 http fetch GET https://registry.npmjs.org/@types/node/-/node-22.19.11.tgz attempt 3 failed with EACCES
+404 http fetch GET https://registry.npmjs.org/@types/d3-shape/-/d3-shape-3.1.8.tgz attempt 3 failed with EACCES
+405 http fetch GET https://registry.npmjs.org/@types/d3-array/-/d3-array-3.2.2.tgz attempt 3 failed with EACCES
+406 http fetch GET https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.2.1.tgz attempt 3 failed with EACCES
+407 http fetch GET https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.2.1.tgz attempt 3 failed with EACCES
+408 verbose reify failed optional dependency C:\Users\svmal\OneDrive\Desktop\malu document\node_modules\@tailwindcss\oxide-win32-x64-msvc
+409 silly reify mark deleted [
+409 silly reify   'C:\\Users\\svmal\\OneDrive\\Desktop\\malu document\\node_modules\\@tailwindcss\\oxide-win32-x64-msvc'
+409 silly reify ]
+410 http fetch GET https://registry.npmjs.org/@vercel/analytics/-/analytics-1.6.1.tgz attempt 3 failed with EACCES
+411 http fetch GET https://registry.npmjs.org/@tailwindcss/node/-/node-4.2.1.tgz attempt 3 failed with EACCES
+412 verbose cwd C:\Users\svmal\OneDrive\Desktop\malu document
+413 verbose os Windows_NT 10.0.26200
+414 verbose node v24.13.1
+415 verbose npm  v11.8.0
+416 error Exit handler never called!
+417 error This is an error with npm itself. Please report this error at:
+418 error   <https://github.com/npm/cli/issues>
+419 verbose exit 1
+420 verbose code 1
+421 error A complete log of this run can be found in: C:\Users\svmal\OneDrive\Desktop\malu document\.npm-cache\_logs\2026-02-25T08_31_54_339Z-debug-0.log
