@@ -34,8 +34,11 @@ export default function LoginPage() {
       await signInWithGoogle()
       router.push("/dashboard")
     } catch (error: any) {
+      console.error("Google sign-in failed:", error)
       if (error?.code !== "auth/popup-closed-by-user") {
-        setErrorMsg("Failed to sign in with Google. Please try again.")
+        setErrorMsg(
+          error?.message || "Failed to sign in with Google. Please try again."
+        )
       }
     } finally {
       setIsGoogleLoading(false)

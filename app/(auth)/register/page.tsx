@@ -34,8 +34,11 @@ export default function RegisterPage() {
       await signInWithGoogle()
       router.push("/dashboard")
     } catch (error: any) {
+      console.error("Google sign-up failed:", error)
       if (error?.code !== "auth/popup-closed-by-user") {
-        setErrorMsg("Failed to sign up with Google. Please try again.")
+        setErrorMsg(
+          error?.message || "Failed to sign up with Google. Please try again."
+        )
       }
     } finally {
       setIsGoogleLoading(false)
